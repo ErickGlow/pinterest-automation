@@ -1,0 +1,5 @@
+requests
+Pillow
+anthropic
+selenium
+webdriver-manager
